@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0a0d15;
+  color: #ffffff;
+  font-family: "Space Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #00e4ff;
+  outline-offset: 2px;
+}
+
+button {
+  font: inherit;
+}
+
+.animate-in {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.animate-in.zoom-in {
+  transform: scale(0.95);
+  animation: zoomIn 0.8s ease forwards;
+}
+
+.animate-in.delay-300 {
+  animation-delay: 0.3s;
+}
+
+.animate-in.delay-500 {
+  animation-delay: 0.5s;
+}
+
+.fade-in {}
+.slide-in-from-bottom-8 {}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
